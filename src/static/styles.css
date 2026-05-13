@@ -28,6 +28,11 @@ header h1 {
   margin-bottom: 10px;
 }
 
+#auth-status {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
 main {
   display: flex;
   flex-wrap: wrap;
@@ -48,6 +53,21 @@ section {
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
   width: 100%;
   max-width: 500px;
+}
+
+#auth-container,
+#dashboard-container {
+  max-width: 500px;
+}
+
+.helper-text {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #555;
+}
+
+#active-user {
+  margin-bottom: 10px;
 }
 
 section h3 {
@@ -111,18 +131,28 @@ section h3 {
 }
 
 .delete-btn {
-  background: none;
-  border: none;
+  background-color: #fff;
+  border: 1px solid #c62828;
   color: #c62828;
   cursor: pointer;
-  font-size: 14px;
-  padding: 2px 5px;
+  font-size: 13px;
+  padding: 3px 8px;
   transition: all 0.2s;
   border-radius: 3px;
 }
 
 .delete-btn:hover {
-  background-color: #ffebee;
+  background-color: #c62828;
+  color: #fff;
+}
+
+.action-btn {
+  margin-top: 8px;
+  background-color: #2e7d32;
+}
+
+.action-btn:hover {
+  background-color: #1b5e20;
 }
 
 .participants-section p {
@@ -190,6 +220,13 @@ button:hover {
 
 .hidden {
   display: none;
+}
+
+#message {
+  margin: 10px auto 0;
+  max-width: 1040px;
+  padding: 10px;
+  border-radius: 4px;
 }
 
 footer {
